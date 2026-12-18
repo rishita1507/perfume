@@ -1,0 +1,259 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f1eb;
+    font-family: Arial, sans-serif;
+    color: #29231f;
+}
+
+/* Navbar */
+
+.navbar {
+    background-color: #211c19;
+    padding: 20px 0;
+}
+
+.navbar-brand {
+    color: #d8b77c;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.navbar-brand:hover {
+    color: #d8b77c;
+}
+
+.nav-text {
+    color: #e5ded3;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+/* Main Section */
+
+.main-section {
+    padding: 45px 0;
+}
+
+/* Heading */
+
+.heading {
+    margin-bottom: 30px;
+}
+
+.sub-heading {
+    color: #a17b43;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.heading h1 {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.heading h1 span {
+    color: #a17b43;
+}
+
+.heading p:last-child {
+    color: #81776d;
+}
+
+/* Summary */
+
+.summary-card {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e8dfd2;
+}
+
+.summary-card i {
+    color: #a17b43;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.summary-card h6 {
+    color: #81776d;
+}
+
+.summary-card h3 {
+    font-weight: bold;
+}
+
+/* Form */
+
+.form-card {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 14px;
+    border: 1px solid #e8dfd2;
+    margin-bottom: 50px;
+}
+
+.section-title {
+    margin-bottom: 25px;
+}
+
+.section-title h4 {
+    font-weight: bold;
+}
+
+.section-title p {
+    color: #81776d;
+    font-size: 14px;
+}
+
+.form-card label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.form-control,
+.form-select {
+    padding: 11px;
+    border: 1px solid #ded5ca;
+    border-radius: 7px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #a17b43;
+    box-shadow: 0 0 0 3px rgba(161, 123, 67, 0.12);
+}
+
+/* Buttons */
+
+.add-btn,
+.update-btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 7px;
+    color: white;
+    background-color: #29231f;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.add-btn:hover,
+.update-btn:hover {
+    background-color: #a17b43;
+}
+
+.update-btn {
+    display: none;
+    background-color: #a17b43;
+}
+
+/* Collection */
+
+.collection-heading {
+    margin-bottom: 25px;
+}
+
+.collection-heading h3 {
+    font-weight: bold;
+}
+
+.collection-heading p {
+    color: #81776d;
+    font-size: 14px;
+}
+
+/* Perfume Card */
+
+.perfume-card {
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #e8dfd2;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.perfume-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.perfume-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: contain;
+    background-color: #eee8df;
+    padding: 15px;
+}
+
+.perfume-info {
+    padding: 20px;
+}
+
+.perfume-info h5 {
+    font-weight: bold;
+}
+
+.perfume-info p {
+    color: #81776d;
+    font-size: 14px;
+}
+
+.perfume-price {
+    color: #a17b43;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.perfume-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.perfume-actions button {
+    flex: 1;
+    padding: 9px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.edit-btn {
+    background-color: #29231f;
+    color: white;
+}
+
+.delete-btn {
+    background-color: #f3e2dd;
+    color: #a13d2c;
+}
+
+.favorite-btn {
+    background-color: #f5eee4;
+    color: #a17b43;
+}
+
+@media (max-width: 576px) {
+
+    .heading h1 {
+        font-size: 32px;
+    }
+
+    .nav-text {
+        display: none;
+    }
+
+    .form-card {
+        padding: 20px;
+    }
+
+}
